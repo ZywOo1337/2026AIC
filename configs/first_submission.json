@@ -1,0 +1,16 @@
+{
+  "extends": "baseline_all.json",
+  "epochs": 8,
+  "batch_size": 1,
+  "workers": 2,
+  "min_size": 512,
+  "max_size": 896,
+  "trainable_backbone_layers": 1,
+  "pretrained": "coco",
+  "warmup_epochs": 1,
+  "early_stopping_patience": 3,
+  "random_crop_probability": 0.2,
+  "min_crop_scale": 0.8,
+  "accumulation_steps": 1,
+  "seed": 42
+}

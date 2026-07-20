@@ -1,0 +1,20 @@
+{
+  "extends": "third_submission.json",
+  "epochs": 5,
+  "learning_rate": 0.00001,
+  "attention_lr_multiplier": 5.0,
+  "infrared_standardization_strength": 0.0,
+  "class_aware_power": 0.12,
+  "max_sample_weight": 1.8,
+  "class_sample_boosts": "8:1.20",
+  "rgb_brightness": 0.10,
+  "infrared_contrast": 0.15,
+  "depth_noise_std": 0.005,
+  "random_crop_probability": 0.10,
+  "min_crop_scale": 0.85,
+  "modality_dropout_probability": 0.05,
+  "warmup_epochs": 0,
+  "early_stopping_patience": 3,
+  "init_checkpoint": "runs/second_submission/best.pt",
+  "seed": 46
+}

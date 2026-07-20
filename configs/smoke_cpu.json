@@ -1,0 +1,18 @@
+{
+  "epochs": 1,
+  "batch_size": 1,
+  "workers": 0,
+  "min_size": 64,
+  "max_size": 64,
+  "pretrained": "none",
+  "device": "cpu",
+  "no_amp": true,
+  "flip_probability": 0.0,
+  "random_crop_probability": 0.0,
+  "rgb_brightness": 0.0,
+  "infrared_contrast": 0.0,
+  "depth_noise_std": 0.0,
+  "modality_dropout_probability": 0.0,
+  "warmup_epochs": 0,
+  "early_stopping_patience": 0
+}

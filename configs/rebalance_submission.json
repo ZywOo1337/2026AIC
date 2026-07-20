@@ -1,0 +1,12 @@
+{
+  "extends": "second_submission.json",
+  "epochs": 3,
+  "learning_rate": 0.00001,
+  "class_aware_sampling": false,
+  "random_crop_probability": 0.05,
+  "modality_dropout_probability": 0.02,
+  "warmup_epochs": 0,
+  "early_stopping_patience": 2,
+  "init_checkpoint": "runs/second_submission/best.pt",
+  "seed": 44
+}

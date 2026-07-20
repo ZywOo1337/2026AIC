@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trisense-det"
+version = "0.4.0"
+description = "Offline RGB-Infrared-Depth object detection baseline for urban scenes"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = "MIT"
+authors = [{name = "TriSense Contributors"}]
+dependencies = [
+  "numpy>=1.26,<3",
+  "Pillow>=10.4,<13",
+  "torch>=2.5,<2.6",
+  "torchvision>=0.20,<0.21",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<10",
+  "ruff>=0.9,<1",
+]
+
+[project.scripts]
+trisense-check = "trisense.environment:main"
+trisense-analyze = "trisense.analyze:main"
+trisense-experiments = "trisense.experiments:main"
+trisense-prepare = "trisense.prepare:main"
+trisense-train = "trisense.train:main"
+trisense-infer = "trisense.infer:main"
+trisense-tune-threshold = "trisense.tune_threshold:main"
+trisense-average-checkpoints = "trisense.average_checkpoints:main"
+trisense-submit = "trisense.submission:main"
+trisense-smoke = "trisense.smoke:main"
+
+[tool.setuptools]
+packages = ["trisense"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]
